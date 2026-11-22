@@ -30,7 +30,7 @@ msgstr "https://clickandsay.com/"
 #. Description of the plugin
 #: clickandsay.php
 msgid "Adds the ClickAndSay feedback widget to your site. Clients click on any spot of a page and say what should change."
-msgstr "Fügt das ClickAndSay-Feedback-Widget zu deiner Website hinzu. Kunden klicken auf eine Stelle der Seite und sagen, was sich ändern soll."
+msgstr "Fügt Ihrer Website das Feedback-Widget von ClickAndSay hinzu. Kunden klicken auf eine Stelle der Seite und sagen, was sich ändern soll."
 
 #. Author of the plugin
 #: clickandsay.php
@@ -64,7 +64,7 @@ msgstr "Laden für"
 
 #: includes/class-clickandsay-admin.php:88
 msgid "Open your ClickAndSay dashboard, copy the feedback link of this project and paste it here. The plugin keeps only the key from it."
-msgstr "Öffne dein ClickAndSay-Dashboard, kopiere den Feedback-Link dieses Projekts und füge ihn hier ein. Das Plugin behält nur den Schlüssel daraus."
+msgstr "Öffnen Sie Ihr ClickAndSay-Dashboard, kopieren Sie den Feedback-Link dieses Projekts und fügen Sie ihn hier ein. Das Plugin behält davon nur den Schlüssel."
 
 #: includes/class-clickandsay-admin.php:92
 msgid "Open ClickAndSay dashboard"
@@ -73,11 +73,11 @@ msgstr "ClickAndSay-Dashboard öffnen"
 #: includes/class-clickandsay-admin.php:93
 #: includes/class-clickandsay-admin.php:287
 msgid "(opens in a new tab)"
-msgstr "(öffnet in neuem Tab)"
+msgstr "(öffnet in einem neuen Tab)"
 
 #: includes/class-clickandsay-admin.php:107
 msgid "The key or the whole link, for example https://clickandsay.com/?feedback=abc123xyz0. You do not need it for the widget to load. It links this site to your dashboard and lets you check the connection."
-msgstr "Der Schlüssel oder der ganze Link, zum Beispiel https://clickandsay.com/?feedback=abc123xyz0. Für das Laden des Widgets brauchst du ihn nicht. Er verknüpft diese Website mit deinem Dashboard und lässt dich die Verbindung prüfen."
+msgstr "Der Schlüssel oder der ganze Link, zum Beispiel https://clickandsay.com/?feedback=abc123xyz0. Damit das Widget lädt, brauchen Sie ihn nicht. Er verknüpft diese Website mit Ihrem Dashboard und erlaubt die Prüfung der Verbindung."
 
 #: includes/class-clickandsay-admin.php:119
 msgid "Load the ClickAndSay script on my site"
@@ -85,7 +85,7 @@ msgstr "ClickAndSay-Skript auf meiner Website laden"
 
 #: includes/class-clickandsay-admin.php:121
 msgid "Until you tick this, the plugin adds nothing to your pages and contacts no outside server. The script loads in the footer and stays invisible until someone opens your feedback link."
-msgstr "Solange du das nicht ankreuzt, fügt das Plugin deinen Seiten nichts hinzu und kontaktiert keinen fremden Server. Das Skript lädt im Footer und bleibt unsichtbar, bis jemand deinen Feedback-Link öffnet."
+msgstr "Solange Sie hier kein Häkchen setzen, fügt das Plugin Ihren Seiten nichts hinzu und kontaktiert keinen fremden Server. Das Skript lädt im Footer und bleibt unsichtbar, bis jemand Ihren Feedback-Link öffnet."
 
 #: includes/class-clickandsay-admin.php:131
 msgid "Everyone"
@@ -101,11 +101,11 @@ msgstr "Nur diese Rollen"
 
 #: includes/class-clickandsay-admin.php:156
 msgid "Handy while a site is still in review: load the widget only for your client's account."
-msgstr "Praktisch, solange die Website in der Abnahme ist: Lade das Widget nur für das Konto deines Kunden."
+msgstr "Praktisch, solange die Website in der Abnahme ist: Laden Sie das Widget nur für das Konto Ihres Kunden."
 
 #: includes/class-clickandsay-admin.php:164
 msgid "You are not allowed to do this."
-msgstr "Das darfst du nicht."
+msgstr "Dafür fehlt Ihnen die Berechtigung."
 
 #: includes/class-clickandsay-admin.php:209
 msgid "No project connected yet."
@@ -117,11 +117,11 @@ msgstr "Projektschlüssel gespeichert."
 
 #: includes/class-clickandsay-admin.php:214
 msgid "The script loads in the footer of your public pages. Never in wp-admin."
-msgstr "Das Skript lädt im Footer deiner öffentlichen Seiten. Nie im wp-admin."
+msgstr "Das Skript lädt im Footer Ihrer öffentlichen Seiten. Nie im wp-admin."
 
 #: includes/class-clickandsay-admin.php:215
 msgid "Widget is off. Nothing is added to your pages."
-msgstr "Widget ist aus. Deinen Seiten wird nichts hinzugefügt."
+msgstr "Das Widget ist aus. Ihren Seiten wird nichts hinzugefügt."
 
 #. translators: %s: project name from the ClickAndSay dashboard.
 #: includes/class-clickandsay-admin.php:224
@@ -135,15 +135,15 @@ msgstr "Verbunden."
 
 #: includes/class-clickandsay-admin.php:231
 msgid "The project is paused in your dashboard."
-msgstr "Das Projekt ist in deinem Dashboard pausiert."
+msgstr "Das Projekt ist in Ihrem Dashboard pausiert."
 
 #: includes/class-clickandsay-admin.php:234
 msgid "clickandsay.com did not answer. Try again in a minute."
-msgstr "clickandsay.com hat nicht geantwortet. Versuch es in einer Minute noch einmal."
+msgstr "clickandsay.com hat nicht geantwortet. Versuchen Sie es in einer Minute noch einmal."
 
 #: includes/class-clickandsay-admin.php:236
 msgid "ClickAndSay does not know this key. Copy the link again from your dashboard."
-msgstr "ClickAndSay kennt diesen Schlüssel nicht. Kopiere den Link noch einmal aus deinem Dashboard."
+msgstr "ClickAndSay kennt diesen Schlüssel nicht. Kopieren Sie den Link noch einmal aus Ihrem Dashboard."
 
 #: includes/class-clickandsay-admin.php:245
 msgid "Done:"
@@ -155,7 +155,7 @@ msgstr "Offen:"
 
 #: includes/class-clickandsay-admin.php:266
 msgid "Your clients click on the spot that bugs them and say what should change. You get it as a task with a screenshot."
-msgstr "Deine Kunden klicken auf die Stelle, die sie stört, und sagen, was sich ändern soll. Du bekommst es als Aufgabe mit Screenshot."
+msgstr "Ihre Kunden klicken auf die Stelle, die sie stört, und sagen, was sich ändern soll. Sie bekommen es als Aufgabe mit Screenshot."
 
 #: includes/class-clickandsay-admin.php:280
 msgid "Check and share"
@@ -175,8 +175,8 @@ msgstr "„Verbindung prüfen“ fragt bei clickandsay.com Name und Status diese
 
 #: includes/class-clickandsay-settings.php:73
 msgid "That project key does not look right. It is the part after \"feedback=\" in your ClickAndSay link."
-msgstr "Dieser Projektschlüssel sieht nicht richtig aus. Er steht in deinem ClickAndSay-Link hinter „feedback=“."
+msgstr "Dieser Projektschlüssel sieht nicht richtig aus. Er steht in Ihrem ClickAndSay-Link hinter „feedback=“."
 
 #: includes/class-clickandsay-settings.php:84
 msgid "Pick at least one role, otherwise nobody sees the widget."
-msgstr "Wähle mindestens eine Rolle, sonst sieht niemand das Widget."
+msgstr "Wählen Sie mindestens eine Rolle, sonst sieht niemand das Widget."

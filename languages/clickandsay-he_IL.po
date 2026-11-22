@@ -64,11 +64,11 @@ msgstr "למי לטעון"
 
 #: includes/class-clickandsay-admin.php:88
 msgid "Open your ClickAndSay dashboard, copy the feedback link of this project and paste it here. The plugin keeps only the key from it."
-msgstr "פותחים את לוח הבקרה של ClickAndSay, מעתיקים את קישור המשוב של הפרויקט ומדביקים כאן. התוסף שומר רק את המפתח מתוכו."
+msgstr "פותחים את לוח הבקרה של ClickAndSay, מעתיקים את קישור המשוב של הפרויקט ומדביקים כאן. התוסף שומר ממנו רק את המפתח."
 
 #: includes/class-clickandsay-admin.php:92
 msgid "Open ClickAndSay dashboard"
-msgstr "פתיחת לוח הבקרה של ClickAndSay"
+msgstr "לפתוח את לוח הבקרה של ClickAndSay"
 
 #: includes/class-clickandsay-admin.php:93
 #: includes/class-clickandsay-admin.php:287
@@ -85,7 +85,7 @@ msgstr "לטעון את הסקריפט של ClickAndSay באתר שלי"
 
 #: includes/class-clickandsay-admin.php:121
 msgid "Until you tick this, the plugin adds nothing to your pages and contacts no outside server. The script loads in the footer and stays invisible until someone opens your feedback link."
-msgstr "כל עוד לא סימנת את זה, התוסף לא מוסיף כלום לעמודים ולא פונה לשום שרת חיצוני. הסקריפט נטען בפוטר ונשאר בלתי נראה עד שמישהו פותח את קישור המשוב שלך."
+msgstr "כל עוד לא מסמנים את זה, התוסף לא מוסיף כלום לעמודים ולא פונה לשום שרת חיצוני. הסקריפט נטען בפוטר ונשאר בלתי נראה עד שמישהו פותח את קישור המשוב שלך."
 
 #: includes/class-clickandsay-admin.php:131
 msgid "Everyone"
@@ -117,7 +117,7 @@ msgstr "מפתח הפרויקט נשמר."
 
 #: includes/class-clickandsay-admin.php:214
 msgid "The script loads in the footer of your public pages. Never in wp-admin."
-msgstr "הסקריפט נטען בפוטר של העמודים הציבוריים. ולא באזור הניהול של האתר."
+msgstr "הסקריפט נטען בפוטר של העמודים הציבוריים, אף פעם לא באזור הניהול."
 
 #: includes/class-clickandsay-admin.php:215
 msgid "Widget is off. Nothing is added to your pages."
@@ -127,7 +127,7 @@ msgstr "הווידג׳ט כבוי. שום דבר לא מתווסף לעמודי�
 #: includes/class-clickandsay-admin.php:224
 #, php-format
 msgid "Connected to \"%s\"."
-msgstr "מחובר ל-\"%s\"."
+msgstr "מחובר ל-״%s״."
 
 #: includes/class-clickandsay-admin.php:226
 msgid "Connected."
@@ -155,7 +155,7 @@ msgstr "פתוח:"
 
 #: includes/class-clickandsay-admin.php:266
 msgid "Your clients click on the spot that bugs them and say what should change. You get it as a task with a screenshot."
-msgstr "הלקוחות שלך לוחצים על המקום שמפריע להם ואומרים מה צריך לשנות. מקבלים את זה כמשימה עם צילום מסך."
+msgstr "הלקוחות שלך לוחצים על המקום שמפריע להם ואומרים מה צריך לשנות. אצלך זה מגיע כמשימה עם צילום מסך."
 
 #: includes/class-clickandsay-admin.php:280
 msgid "Check and share"
@@ -163,7 +163,7 @@ msgstr "בדיקה ושיתוף"
 
 #: includes/class-clickandsay-admin.php:284
 msgid "Check connection"
-msgstr "בדיקת חיבור"
+msgstr "בדוק חיבור"
 
 #: includes/class-clickandsay-admin.php:287
 msgid "Try the feedback link"
@@ -171,11 +171,11 @@ msgstr "לנסות את קישור המשוב"
 
 #: includes/class-clickandsay-admin.php:289
 msgid "\"Check connection\" asks clickandsay.com for this project's name and status. It sends only the project key."
-msgstr "\"בדיקת חיבור\" שואלת את clickandsay.com מה השם והסטטוס של הפרויקט. נשלח רק מפתח הפרויקט."
+msgstr "״בדוק חיבור״ שולח ל-clickandsay.com בקשה לשם ולסטטוס של הפרויקט. נשלח רק מפתח הפרויקט."
 
 #: includes/class-clickandsay-settings.php:73
 msgid "That project key does not look right. It is the part after \"feedback=\" in your ClickAndSay link."
-msgstr "המפתח הזה לא נראה תקין. זה החלק אחרי \"feedback=\" בקישור של ClickAndSay."
+msgstr "המפתח הזה לא נראה תקין. זה החלק שאחרי ״feedback=״ בקישור של ClickAndSay."
 
 #: includes/class-clickandsay-settings.php:84
 msgid "Pick at least one role, otherwise nobody sees the widget."
