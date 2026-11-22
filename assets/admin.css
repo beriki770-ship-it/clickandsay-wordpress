@@ -1,0 +1,16 @@
+/* ClickAndSay settings page. Native WP admin with the ClickAndSay emerald and navy. Logical properties keep RTL correct. */
+.clickandsay-wrap { --cas-accent: #007f68; --cas-navy: #101d28; max-width: 860px; }
+.clickandsay-title { display: flex; align-items: center; gap: 10px; }
+.clickandsay-title img { border-radius: 8px; }
+.clickandsay-lead { font-size: 14px; max-width: 60ch; }
+.clickandsay-status { margin: 16px 0; padding: 12px 16px; background: #fff; border: 1px solid #c3c4c7; border-inline-start: 4px solid var(--cas-accent); }
+.clickandsay-status li { margin: 4px 0; padding-inline-start: 22px; position: relative; }
+.clickandsay-status li::before { content: ""; position: absolute; inset-inline-start: 0; top: .35em; width: 10px; height: 10px; border-radius: 50%; border: 2px solid #8c8f94; }
+.clickandsay-status li.is-done::before { background: var(--cas-accent); border-color: var(--cas-accent); }
+.clickandsay-roles { margin-block: 6px 0; margin-inline-start: 24px; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.clickandsay-card { margin-top: 24px; padding: 4px 16px 16px; background: #fff; border: 1px solid #c3c4c7; }
+.clickandsay-inline { display: inline-block; margin-inline-end: 8px; }
+.clickandsay-wrap .button-primary { background: var(--cas-accent); border-color: var(--cas-accent); }
+.clickandsay-wrap .button-primary:hover, .clickandsay-wrap .button-primary:focus { background: #00664f; border-color: #00664f; }
+.clickandsay-open::after { content: " \2197"; }
+[dir="rtl"] .clickandsay-open::after { content: " \2196"; }

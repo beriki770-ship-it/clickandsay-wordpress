@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <!-- ClickAndSay app icon: the flat C symbol (media/home/logo-symbol-flat.svg, design
+       2026-10-14) on ink #101D28. The ink fills the whole 192x192 canvas so OS masks
+       (circle/squircle) can crop it - required for manifest "purpose":"maskable"; the
+       symbol stays inside the central 80% safe zone with >=25% clear space. -->
+  <rect width="192" height="192" fill="#101D28"/>
+  <g transform="translate(96 96) scale(0.27) translate(-254 -256)"><path d="M458 158 C416 68 306 42 198 88 C83 136 30 240 57 333 C85 434 203 476 312 423 C345 407 375 385 400 356 C314 404 220 410 162 360 C101 308 121 224 189 170 C264 110 374 97 458 158 Z" fill="#007F68"/><path d="M458 158 C374 97 264 110 189 170 C144 206 120 254 129 298 C137 226 210 171 280 150 C345 130 408 134 458 158 Z" fill="#C5784F"/><path d="M57 333 C85 434 203 476 312 423 C345 407 375 385 400 356 C333 421 230 452 151 415 C110 396 79 367 57 333 Z" fill="#C5784F"/></g>
+</svg>

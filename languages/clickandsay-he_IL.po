@@ -1,0 +1,182 @@
+# Copyright (C) 2026 Wild Digital Moments
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ClickAndSay 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/clickandsay\n"
+"Last-Translator: Wild Digital Moments\n"
+"Language-Team: Hebrew\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-21T10:58:30+00:00\n"
+"PO-Revision-Date: 2026-11-21 12:00+0000\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: clickandsay\n"
+"Language: he_IL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: clickandsay.php
+msgid "ClickAndSay"
+msgstr "ClickAndSay"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: clickandsay.php
+msgid "https://clickandsay.com/"
+msgstr "https://clickandsay.com/"
+
+#. Description of the plugin
+#: clickandsay.php
+msgid "Adds the ClickAndSay feedback widget to your site. Clients click on any spot of a page and say what should change."
+msgstr "מוסיף לאתר שלך את וידג׳ט המשוב של ClickAndSay. הלקוחות לוחצים על נקודה בעמוד ואומרים מה צריך להשתנות."
+
+#. Author of the plugin
+#: clickandsay.php
+msgid "Wild Digital Moments"
+msgstr "Wild Digital Moments"
+
+#: includes/class-clickandsay-admin.php:46
+msgid "Settings"
+msgstr "הגדרות"
+
+#: includes/class-clickandsay-admin.php:64
+msgid "1. Connect your project"
+msgstr "1. חיבור הפרויקט"
+
+#: includes/class-clickandsay-admin.php:65
+msgid "Project key"
+msgstr "מפתח הפרויקט"
+
+#: includes/class-clickandsay-admin.php:67
+msgid "2. Turn it on"
+msgstr "2. הפעלה"
+
+#: includes/class-clickandsay-admin.php:68
+msgid "Widget"
+msgstr "הווידג׳ט"
+
+#: includes/class-clickandsay-admin.php:69
+#: includes/class-clickandsay-admin.php:135
+msgid "Load it for"
+msgstr "למי לטעון"
+
+#: includes/class-clickandsay-admin.php:88
+msgid "Open your ClickAndSay dashboard, copy the feedback link of this project and paste it here. The plugin keeps only the key from it."
+msgstr "פותחים את לוח הבקרה של ClickAndSay, מעתיקים את קישור המשוב של הפרויקט ומדביקים כאן. התוסף שומר רק את המפתח מתוכו."
+
+#: includes/class-clickandsay-admin.php:92
+msgid "Open ClickAndSay dashboard"
+msgstr "פתיחת לוח הבקרה של ClickAndSay"
+
+#: includes/class-clickandsay-admin.php:93
+#: includes/class-clickandsay-admin.php:287
+msgid "(opens in a new tab)"
+msgstr "(נפתח בלשונית חדשה)"
+
+#: includes/class-clickandsay-admin.php:107
+msgid "The key or the whole link, for example https://clickandsay.com/?feedback=abc123xyz0. You do not need it for the widget to load. It links this site to your dashboard and lets you check the connection."
+msgstr "המפתח או הקישור המלא, למשל https://clickandsay.com/?feedback=abc123xyz0. הווידג׳ט נטען גם בלעדיו. המפתח מקשר את האתר ללוח הבקרה ומאפשר לבדוק את החיבור."
+
+#: includes/class-clickandsay-admin.php:119
+msgid "Load the ClickAndSay script on my site"
+msgstr "לטעון את הסקריפט של ClickAndSay באתר שלי"
+
+#: includes/class-clickandsay-admin.php:121
+msgid "Until you tick this, the plugin adds nothing to your pages and contacts no outside server. The script loads in the footer and stays invisible until someone opens your feedback link."
+msgstr "כל עוד לא סימנת את זה, התוסף לא מוסיף כלום לעמודים ולא פונה לשום שרת חיצוני. הסקריפט נטען בפוטר ונשאר בלתי נראה עד שמישהו פותח את קישור המשוב שלך."
+
+#: includes/class-clickandsay-admin.php:131
+msgid "Everyone"
+msgstr "כולם"
+
+#: includes/class-clickandsay-admin.php:132
+msgid "Logged-in users only"
+msgstr "רק משתמשים מחוברים"
+
+#: includes/class-clickandsay-admin.php:133
+msgid "Only these roles"
+msgstr "רק התפקידים האלה"
+
+#: includes/class-clickandsay-admin.php:156
+msgid "Handy while a site is still in review: load the widget only for your client's account."
+msgstr "שימושי כשהאתר עדיין בבדיקה: אפשר לטעון את הווידג׳ט רק לחשבון של הלקוח."
+
+#: includes/class-clickandsay-admin.php:164
+msgid "You are not allowed to do this."
+msgstr "אין לך הרשאה לעשות את זה."
+
+#: includes/class-clickandsay-admin.php:209
+msgid "No project connected yet."
+msgstr "עוד לא חובר פרויקט."
+
+#: includes/class-clickandsay-admin.php:211
+msgid "Project key saved."
+msgstr "מפתח הפרויקט נשמר."
+
+#: includes/class-clickandsay-admin.php:214
+msgid "The script loads in the footer of your public pages. Never in wp-admin."
+msgstr "הסקריפט נטען בפוטר של העמודים הציבוריים. ולא באזור הניהול של האתר."
+
+#: includes/class-clickandsay-admin.php:215
+msgid "Widget is off. Nothing is added to your pages."
+msgstr "הווידג׳ט כבוי. שום דבר לא מתווסף לעמודים."
+
+#. translators: %s: project name from the ClickAndSay dashboard.
+#: includes/class-clickandsay-admin.php:224
+#, php-format
+msgid "Connected to \"%s\"."
+msgstr "מחובר ל-\"%s\"."
+
+#: includes/class-clickandsay-admin.php:226
+msgid "Connected."
+msgstr "מחובר."
+
+#: includes/class-clickandsay-admin.php:231
+msgid "The project is paused in your dashboard."
+msgstr "הפרויקט מושהה בלוח הבקרה שלך."
+
+#: includes/class-clickandsay-admin.php:234
+msgid "clickandsay.com did not answer. Try again in a minute."
+msgstr "clickandsay.com לא ענה. כדאי לנסות שוב עוד דקה."
+
+#: includes/class-clickandsay-admin.php:236
+msgid "ClickAndSay does not know this key. Copy the link again from your dashboard."
+msgstr "ClickAndSay לא מכיר את המפתח הזה. כדאי להעתיק שוב את הקישור מלוח הבקרה."
+
+#: includes/class-clickandsay-admin.php:245
+msgid "Done:"
+msgstr "בוצע:"
+
+#: includes/class-clickandsay-admin.php:245
+msgid "Open:"
+msgstr "פתוח:"
+
+#: includes/class-clickandsay-admin.php:266
+msgid "Your clients click on the spot that bugs them and say what should change. You get it as a task with a screenshot."
+msgstr "הלקוחות שלך לוחצים על המקום שמפריע להם ואומרים מה צריך לשנות. מקבלים את זה כמשימה עם צילום מסך."
+
+#: includes/class-clickandsay-admin.php:280
+msgid "Check and share"
+msgstr "בדיקה ושיתוף"
+
+#: includes/class-clickandsay-admin.php:284
+msgid "Check connection"
+msgstr "בדיקת חיבור"
+
+#: includes/class-clickandsay-admin.php:287
+msgid "Try the feedback link"
+msgstr "לנסות את קישור המשוב"
+
+#: includes/class-clickandsay-admin.php:289
+msgid "\"Check connection\" asks clickandsay.com for this project's name and status. It sends only the project key."
+msgstr "\"בדיקת חיבור\" שואלת את clickandsay.com מה השם והסטטוס של הפרויקט. נשלח רק מפתח הפרויקט."
+
+#: includes/class-clickandsay-settings.php:73
+msgid "That project key does not look right. It is the part after \"feedback=\" in your ClickAndSay link."
+msgstr "המפתח הזה לא נראה תקין. זה החלק אחרי \"feedback=\" בקישור של ClickAndSay."
+
+#: includes/class-clickandsay-settings.php:84
+msgid "Pick at least one role, otherwise nobody sees the widget."
+msgstr "צריך לבחור לפחות תפקיד אחד, אחרת אף אחד לא יראה את הווידג׳ט."
