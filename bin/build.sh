@@ -6,6 +6,8 @@ VERSION=$(sed -n 's/^ \* Version: *//p' clickandsay.php | tr -d '\r')
 STAGE=$(mktemp -d)
 mkdir -p "$STAGE/clickandsay" dist
 cp -r clickandsay.php uninstall.php readme.txt LICENSE includes assets languages "$STAGE/clickandsay/"
+# wp.org review: translations come from translate.wordpress.org, ship only the .pot.
+rm -f "$STAGE"/clickandsay/languages/*.po "$STAGE"/clickandsay/languages/*.mo
 rm -f "dist/clickandsay-$VERSION.zip"
 if command -v zip >/dev/null 2>&1; then
 	(cd "$STAGE" && zip -qr - clickandsay) > "dist/clickandsay-$VERSION.zip"

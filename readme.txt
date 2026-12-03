@@ -1,10 +1,10 @@
 === ClickAndSay ===
-Contributors: wilddigitalmoments
+Contributors: wildandskippy
 Tags: feedback, client feedback, website feedback, annotation, bug report
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,7 +52,7 @@ The plugin itself does no tracking and sends no data about your site or your vis
 
 = Do I need a ClickAndSay account? =
 
-Yes. The plugin only loads the widget. The feedback lands in your ClickAndSay dashboard, and you need an account for that. There is a free plan.
+Yes. The plugin only loads the widget. The feedback lands in your ClickAndSay dashboard, and you need an account for that. There is a 14-day free trial, no card needed.
 
 = Will my visitors see a feedback button? =
 
@@ -83,10 +83,16 @@ All plugin settings are removed from the database. Your feedback stays in your C
 
 == Changelog ==
 
+= 1.0.1 =
+* The Project key help text now says what the key is for: linking the site to your project (ownership check) and the connection check. The widget still loads without it.
+
 = 1.0.0 =
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Text fix on the settings page, no functional change.
 
 = 1.0.0 =
 First release.

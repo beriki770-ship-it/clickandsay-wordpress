@@ -76,8 +76,8 @@ msgid "(opens in a new tab)"
 msgstr "(öffnet in einem neuen Tab)"
 
 #: includes/class-clickandsay-admin.php:107
-msgid "The key or the whole link, for example https://clickandsay.com/?feedback=abc123xyz0. You do not need it for the widget to load. It links this site to your dashboard and lets you check the connection."
-msgstr "Der Schlüssel oder der ganze Link, zum Beispiel https://clickandsay.com/?feedback=abc123xyz0. Damit das Widget lädt, brauchen Sie ihn nicht. Er verknüpft diese Website mit Ihrem Dashboard und erlaubt die Prüfung der Verbindung."
+msgid "The key or the whole link, for example https://clickandsay.com/?feedback=abc123xyz0. The widget loads without it, but this site then stays unlinked from your project: ClickAndSay cannot confirm the site is yours and the Check connection button does not work. Paste it here."
+msgstr "Der Schlüssel oder der ganze Link, zum Beispiel https://clickandsay.com/?feedback=abc123xyz0. Das Widget lädt auch ohne ihn, aber diese Website bleibt dann von Ihrem Projekt getrennt: ClickAndSay kann nicht bestätigen, dass die Website Ihnen gehört, und die Schaltfläche Verbindung prüfen funktioniert nicht. Fügen Sie ihn hier ein."
 
 #: includes/class-clickandsay-admin.php:119
 msgid "Load the ClickAndSay script on my site"

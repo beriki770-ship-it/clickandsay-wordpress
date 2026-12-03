@@ -19,6 +19,33 @@ class ClickAndSay_Frontend {
 	 */
 	public static function init() {
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'enqueue' ) );
+		add_action( 'wp_head', array( __CLASS__, 'print_verify_meta' ) );
+	}
+
+	/**
+	 * Ownership proof for ClickAndSay: a hash of the project key, never the key itself.
+	 * Same formula as the server (fx_site_plugin_proof), so it must stay byte for byte.
+	 *
+	 * @param string $token Project key.
+	 * @return string
+	 */
+	public static function verify_code( $token ) {
+		return 'wp-' . substr( hash( 'sha256', 'clickandsay-verify:' . $token ), 0, 32 );
+	}
+
+	/**
+	 * Print the ownership meta tag on the public front end once a project key is saved.
+	 * Independent of the on/off switch and visitor rules: the check is made by an anonymous server fetch.
+	 */
+	public static function print_verify_meta() {
+		if ( is_admin() ) {
+			return;
+		}
+		$s = ClickAndSay_Settings::get();
+		if ( empty( $s['token'] ) ) {
+			return;
+		}
+		echo '<meta name="clickandsay-verify" content="' . esc_attr( self::verify_code( $s['token'] ) ) . '" />' . "\n";
 	}
 
 	/**

@@ -104,7 +104,7 @@ class ClickAndSay_Admin {
 			esc_attr( ClickAndSay_Settings::OPTION ),
 			esc_attr( $s['token'] )
 		);
-		echo '<p class="description" id="clickandsay_token_help">' . esc_html__( 'The key or the whole link, for example https://clickandsay.com/?feedback=abc123xyz0. You do not need it for the widget to load. It links this site to your dashboard and lets you check the connection.', 'clickandsay' ) . '</p>';
+		echo '<p class="description" id="clickandsay_token_help">' . esc_html__( 'The key or the whole link, for example https://clickandsay.com/?feedback=abc123xyz0. The widget loads without it, but this site then stays unlinked from your project: ClickAndSay cannot confirm the site is yours and the Check connection button does not work. Paste it here.', 'clickandsay' ) . '</p>';
 	}
 
 	/**
