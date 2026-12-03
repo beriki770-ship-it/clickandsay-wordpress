@@ -6,7 +6,7 @@ The plugin loads one script (`https://clickandsay.com/client.js`) in the footer 
 
 ## Install
 
-1. Download `clickandsay-1.0.0.zip` from the [latest release](https://github.com/beriki770-ship-it/clickandsay-wordpress/releases/latest).
+1. Download `clickandsay-1.0.1.zip` from the [latest release](https://github.com/beriki770-ship-it/clickandsay-wordpress/releases/latest).
 2. In WordPress: Plugins > Add New > Upload Plugin, upload the zip, activate.
 3. Open Settings > ClickAndSay, paste your project key, tick "Load the ClickAndSay script on my site", save.
 
