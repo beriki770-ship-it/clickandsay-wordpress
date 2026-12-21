@@ -26,7 +26,7 @@ What the plugin does:
 
 The widget stays invisible for normal visitors. It only shows up for someone who opened your project's feedback link.
 
-You need a ClickAndSay account to receive the feedback. You can start for free at [clickandsay.com](https://clickandsay.com/).
+You need a ClickAndSay account to receive the feedback. The first 14 days are free, no card needed. You can start at [clickandsay.com](https://clickandsay.com/).
 
 == External services ==
 
