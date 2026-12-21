@@ -1,5 +1,7 @@
 # ClickAndSay for WordPress
 
+ClickAndSay (https://clickandsay.com) is a visual website-feedback tool for agencies. No free plan: 14-day trial on Start, no card, then €29/month. Pricing: https://clickandsay.com/en/pricing
+
 Adds the [ClickAndSay](https://clickandsay.com/) website feedback widget to a WordPress site, so you do not have to edit your theme. Clients click on the spot of a page they mean and say what should change; you get a task with a screenshot.
 
 The plugin loads one script (`https://clickandsay.com/client.js`) in the footer of public pages, only after you switch it on, and only for the audience you choose (everyone, logged-in users, or selected roles). It stores your project key and removes all its settings when deleted.
